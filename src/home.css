@@ -1,0 +1,52 @@
+@font-face {
+    font-family: 'Lato';
+    src: url('./fonts/Lato-Regular.eot');
+    src: url('./fonts/Lato-Regular.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/Lato-Regular.woff2') format('woff2'),
+        url('./fonts/Lato-Regular.woff') format('woff'),
+        url('./fonts/Lato-Regular.ttf') format('truetype'),
+        url('./fonts/Lato-Regular.svg#Lato') format('svg');
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('./fonts/PlayfairDisplay-Regular.eot');
+    src: url('./fonts/PlayfairDisplay-Regular.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/PlayfairDisplay-Regular.woff2') format('woff2'),
+        url('./fonts/PlayfairDisplay-Regular.woff') format('woff'),
+        url('./fonts/PlayfairDisplay-Regular.ttf') format('truetype'),
+        url('./fonts/PlayfairDisplay-Regular.svg#Playfair Display') format('svg');
+}
+
+#content {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+#content>.img {
+    background-image: url(images/background.jpg);
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+}
+
+.hero {
+    position: absolute;
+    top: 20%;
+    left: 100px;
+    font-family: 'Playfair Display';
+    font-size: 80px;
+    color: #1A1A1A;
+}
+
+.hero>button {
+    font-family: 'Lato';
+    border: none;
+    padding: 15px;
+    border-radius: 20px;
+    background-color: #c9a96e;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}

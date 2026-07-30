@@ -1,0 +1,54 @@
+@font-face {
+    font-family: 'Lato';
+    src: url('./fonts/Lato-Regular.eot');
+    src: url('./fonts/Lato-Regular.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/Lato-Regular.woff2') format('woff2'),
+        url('./fonts/Lato-Regular.woff') format('woff'),
+        url('./fonts/Lato-Regular.ttf') format('truetype'),
+        url('./fonts/Lato-Regular.svg#Lato') format('svg');
+}
+
+@font-face {
+    font-family: 'Playfair Display';
+    src: url('./fonts/PlayfairDisplay-Regular.eot');
+    src: url('./fonts/PlayfairDisplay-Regular.eot?#iefix') format('embedded-opentype'),
+        url('./fonts/PlayfairDisplay-Regular.woff2') format('woff2'),
+        url('./fonts/PlayfairDisplay-Regular.woff') format('woff'),
+        url('./fonts/PlayfairDisplay-Regular.ttf') format('truetype'),
+        url('./fonts/PlayfairDisplay-Regular.svg#Playfair Display') format('svg');
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    background-color: #eaeff1;
+}
+
+.menu-img {
+    width: 100%;
+    border-radius: 12px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.info {
+    display: flex;
+}
+
+
+.card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+h2{
+    font-family: 'Playfair Display';
+}
+
+p {
+    font-family: 'Lato';
+}

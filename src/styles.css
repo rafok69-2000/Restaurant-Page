@@ -48,3 +48,19 @@ body {
     height: 100vh;
 }
 
+#link-github {
+    font-family:'Courier New', Courier, monospace;
+    margin-top: auto;
+    display: flex;
+    justify-content: center;
+    background-color: gray;
+    padding: 10px;
+}
+
+#link-github>a {
+    display: flex;
+    gap: 8px;
+    align-items:end;
+    padding-bottom: 5px;
+    text-decoration: none;
+}

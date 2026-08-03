@@ -2,6 +2,7 @@ import './styles.css';
 
 import { builHome} from './home.js';
 import { buildMenu } from './menu.js';
+import { buildAbout } from './about.js';
 
 builHome();
 
@@ -18,4 +19,9 @@ btnHome.addEventListener('click', () => {
 btnMenu.addEventListener('click', () => {
     content.innerHTML = '';
     buildMenu();
+});
+
+btnAbout.addEventListener('click', () => {
+    content.innerHTML = '';
+    buildAbout();
 });
